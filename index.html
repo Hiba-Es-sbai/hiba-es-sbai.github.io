@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hiba Es-Sbai | Chemometrics & Analytical Sciences</title>
+<meta name="description" content="Selected projects in NIR spectroscopy, multivariate modeling and analytical validation by Hiba Es-Sbai, engineering student in Fez, Morocco.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8f2;color:#102f34;font:17px/1.6 Arial,sans-serif}a{color:inherit;text-decoration:none}header,main,footer{width:min(1180px,90%);margin:auto}header,nav,footer,.row,.actions,figcaption{display:flex;align-items:center;justify-content:space-between;gap:22px}header{height:90px;border-bottom:1px solid #cbd7ce}nav{font-size:15px;gap:32px}a:hover,summary:hover{color:#00796d}.brand{font:bold 24px Georgia;letter-spacing:-1px}.brand span,i{color:#00796d}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4%;padding:86px 0 96px}small,figcaption,.num{font:12px/1.6 monospace;letter-spacing:1.4px;text-transform:uppercase;color:#146960}h1,h2,h3{font:normal 56px/1.06 Georgia,serif;letter-spacing:-2px;margin:18px 0}h1{font-size:clamp(62px,7.4vw,104px);letter-spacing:-.06em}h1 i{display:block}p{color:#425d5e;max-width:55ch}.actions{justify-content:flex-start;font-size:15px;margin-top:32px;flex-wrap:wrap}.btn{background:#103e40;color:white;padding:13px 23px;border-radius:30px}.btn:hover{background:#00796d;color:white}figure{margin:0;background:#0c353a;border-radius:24px;overflow:hidden;position:relative}figcaption{color:#b2f6dd;padding:22px 26px;font-size:11px}svg{display:block;width:100%}button{font:inherit;color:inherit;background:none;border:1px solid #709f99;border-radius:20px;padding:6px 12px;cursor:pointer}button:hover{background:#18555a}section:not(.hero),footer{border-top:1px solid #b5c9c2;padding:64px 0}h2{margin:0 0 32px}details{border-top:1px solid #cad8d1}summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:55px 1fr auto 42px;align-items:center;gap:15px;padding:25px 0}summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:25px;text-align:center;border:1px solid #b9ccc4;border-radius:50%}details[open] summary:after{content:'−';background:#c7f1d8}h3{font-size:clamp(24px,2.7vw,36px);margin:0;letter-spacing:-1px}details p{margin:0 0 28px 70px;max-width:72ch}.bio{display:grid;grid-template-columns:1fr 1fr;gap:6%}.skills p{border-bottom:1px solid #cbd7ce;padding-bottom:16px}.skills b{display:block;color:#103e40}footer{font-size:14px;flex-wrap:wrap}a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #e48645;outline-offset:4px}
+@media(max-width:780px){.hero,.bio{grid-template-columns:1fr;gap:38px}.hero{padding:48px 0}header{height:72px}nav{gap:14px;font-size:14px}summary{grid-template-columns:26px 1fr 36px;gap:7px}summary small{grid-area:2/2}summary:after{grid-area:1/3;font-size:21px}details p{margin-left:33px}h2{font-size:42px}figcaption{padding:16px;letter-spacing:.6px;gap:5px}section:not(.hero),footer{padding:42px 0}.brand{font-size:20px}}
+</style>
+<header id="top"><a class="brand" href="#top">H<span>.</span> ES</a><nav><a href="#work">Projects</a><a href="#about">About</a><a href="https://github.com/Hiba-Es-sbai">GitHub ↗</a></nav></header>
+<main>
+<section class="hero"><div>
+<small>Engineering student &nbsp; / &nbsp; Fez, Morocco</small>
+<h1>Hiba <i>Es-Sbai</i></h1>
+<p>I study chemometrics and analytical sciences. I use spectroscopy and machine learning to explore what a sample’s spectrum can tell us about its composition.</p>
+<div class="actions"><a class="btn" href="#work">Explore my projects ↓</a><a href="#about">My background ↘</a></div>
+</div>
+<figure><figcaption><span>01 / Spectral studies</span><button id="switch" type="button">Show derivative</button></figcaption>
+<svg viewBox="0 0 560 365" role="img" aria-label="Illustrative family of spectral curves"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#6ac9b6" opacity=".19"/></pattern></defs><rect width="560" height="365" fill="url(#grid)"/><g id="waves" fill="none"></g></svg>
+<figcaption><span id="mode">Simulated spectra</span><span>Wavelength →</span></figcaption></figure></section>
+<section id="work"><small>01 / Academic work</small><h2>Selected projects</h2>
+<details open><summary><span class="num">01</span><h3>Moisture in maize</h3><small>NIR · Python · In progress</small></summary>
+<p>Can a near-infrared spectrum predict the moisture content of a maize sample? I examined 80 spectra at 700 wavelengths and compared five ways of preparing the data. I selected an 11-point smoothing window to preserve the shape of the water bands. The next step is to compare a PLS baseline with a 1D convolutional network.</p></details>
+<details><summary><span class="num">02</span><h3>Predicting soil properties</h3><small>Spectroscopy · iPLS</small></summary><p>I used interval partial least squares to identify spectral regions relevant to total soil nitrogen. I also examined how to flag samples that fall outside the range represented by the calibration data.</p></details>
+<details><summary><span class="num">03</span><h3>Sensory profiles of Loire wines</h3><small>Multiblock analysis · R</small></summary><p>I studied how information accumulates across four stages of wine tasting. Multiple factor analysis helped compare groups of sensory variables of different sizes. I used cross-validation to assess what each stage added to the prediction.</p></details>
+<details><summary><span class="num">04</span><h3>Analytical method validation</h3><small>Calibration · Statistics</small></summary><p>I compared linear and quadratic calibration models, with and without weighting. I examined residuals and lack of fit to assess whether the calibration curve described the measurements across the concentration range.</p></details>
+</section>
+<section class="bio" id="about"><div><small>02 / Education</small><h2>About me</h2><p>I’m a final-year engineering student in Analytical Sciences, Chemometrics and Quality Management at the Faculty of Sciences and Techniques of Fez, Morocco.</p><p>I’m interested in research on reliable predictions from laboratory measurements, from choosing a preprocessing method to checking how a model performs on new samples.</p></div>
+<div class="skills"><small>Methods & tools</small><p><b>Analytical sciences</b>NIR spectroscopy, method validation, calibration</p><p><b>Chemometrics</b>PCA, PLS, multiple factor analysis, experimental design</p><p><b>Programming</b>Python, R, C++, HTML, CSS</p></div></section>
+</main>
+<footer><b>Hiba Es-Sbai · Fez, Morocco</b><a href="https://github.com/Hiba-Es-sbai">View my GitHub profile ↗</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const button=document.getElementById('switch'), waves=document.getElementById('waves');
+let derivative=false;
+function draw(){
+ waves.replaceChildren();
+ for(let j=0;j<39;j++){
+ const signal=x=>[[86,32,36],[210,48,106],[330,27,155],[416,47,78],[541,44,114]].reduce((v,[c,w,a])=>v+a*Math.exp(-(((x-c-j*.28)/w)**2)),0);
+ let d='';
+ for(let x=0;x<=560;x+=2){
+ const y=derivative?125+j*3-(signal(x+1)-signal(x-1))*10:202+j*3.9-signal(x)*(1+j*.003);
+ d+=(x?'L':'M')+x+' '+y.toFixed(2);
+ }
+ const path=document.createElementNS(waves.namespaceURI,'path');
+ path.setAttribute('d',d);path.setAttribute('stroke',j===0?'#fff3a7':'hsl('+(65+j*3.1)+' 78% 70%)');path.setAttribute('stroke-width',j===0?'2.6':'1.15');waves.append(path);
+ }
+ button.textContent=derivative?'Show spectra':'Show derivative';
+ document.getElementById('mode').textContent=derivative?'Simulated first derivative':'Simulated spectra';
+}
+button.onclick=()=>{derivative=!derivative;draw()};draw();
+</script></html>
